@@ -1,0 +1,7 @@
+High Severity - Oracle TNS Listener Remote Poisoning (CVSS 7.3 — can divert data or hijack sessions; fix using Oracle's advisory workaround.)
+
+Medium Severity - TLS Multiple Issues (CVSS 6.5 — weak or old TLS settings; fix by using TLS 1.2 or 1.3.)
+
+Informational - Windows, Settings, General, and Service Detection (29 total scan items found; turn off unused services.)
+
+Fix Summary - Apply updates, restrict database access, and keep your PC updated.
